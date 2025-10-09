@@ -30,7 +30,7 @@ Este es mi portafolio personal, desarrollado como una **landing page** moderna y
 
 ## Despliegue 🌍
 
-**Github page** - https://jassalvador.github.io/portafolioWeb/
+**Vercel** - https://jasminsalvador.vercel.app/
 
 
 ## Como ejecutar el proyecto 📌

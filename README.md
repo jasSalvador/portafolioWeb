@@ -4,38 +4,44 @@ Este es mi portafolio personal, desarrollado como una **landing page** moderna y
 
 ## Proyectos incluídos 💻
 
-**Landing page MuServicios**
+- **Landing page DJ**
+    - Desarrollada con HTML - CSS - JavaScript - Bootstrap - PHP para manejo de formulario
+    - Ofrece servicio de arriendo de equipos audiovisuales y animación de eventos
+    - 🚀 Proyecto actualmente en mantenimiento, pronto volverá a estar disponible en el portafolio.
+
+- **Landing page MuServicios**
 
     - Desarrollada en Wordpress
     - Ofrece servicio de prestación de servicios
     - El proyecto se encuentra alojado en [Wirenet Chile] -> [https://muservicios.cl/]
 
-**GestorApp**
+- **GestorApp**
 
     - Desarrollada con Python - Django - MySQL
     - El proyecto permite a cualquier organización gestionar usuarios e ingresos y egresos de dinero
-    - El demo se encuentra en [YouTube] -> Repositorio | Demo
+    - El demo se encuentra en [YouTube] -> [Repositorio](https://github.com/jasSalvador/gestorApp) | [Demo](https://youtu.be/hqRqY9spNdw)
 
-**Games opinion**
+
+- **Games opinion**
 
     - Desarrollada en Bootcamp Vue.js
     - Permite opinar y dar like a diversos videojuegos consumidos desde una API externa
-    - El proyecto se encuentra alojado en [Netlify] -> Repositorio | Web
+    - El proyecto se encuentra alojado en [Netlify] -> [Repositorio](https://github.com/jasSalvador/games_opinion) | [Web](https://gameopinion.netlify.app/)
 
-**Tienda OnLine**
+- **Tienda OnLine**
 
     - Desarrollada en javaScript
     - Simula la compra de productos mediante un carrito dinámico
-    - El royecto se encuentra alojado en [GitHub page] -> Repositorio Web
+    - El proyecto se encuentra alojado en GitHub page -> [Repositorio](https://github.com/jasSalvador/carrito_de_compras_m4) [Web](https://jassalvador.github.io/carrito_de_compras_m4/)
 
-**Digimon API**
+- **Digimon API**
 
     - Aplicación que consume API pública de Digimon para mostrar personajes dinámicamente.
-    - El proyecto se encuentra alojado en GitHub page. Repositorio | Web
+    - El proyecto se encuentra alojado en GitHub page -> [Repositorio](https://github.com/jasSalvador/digimon-api) | [Web](https://jassalvador.github.io/digimon-api/)
 
-**Trivias infantiles**
+- **Trivias infantiles**
     - Juego interactivo de preguntas para niños.
-    - El proyecto se encuentra alojado en GitHub page. Repositorio | Web
+    - El proyecto se encuentra alojado en GitHub page -> [Repositorio](https://github.com/jasSalvador/triviKids) | [Web](https://jassalvador.github.io/triviKids/)
 
 
 ## Tecnologías utilizadas 🚀
